@@ -1,7 +1,6 @@
 # invoice-extractor
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-invoice-extractor)](https://pypi.org/project/trysac-invoice-extractor/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-invoice-extractor)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u100-invoice-extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u100-invoice-extractor/actions/workflows/ci.yml)
 
 Extract invoices and receipts from text into validated JSON with Decimal arithmetic checks per ISO 4217 minor units and a bounded LLM repair loop.
@@ -12,10 +11,12 @@ Invoice data entry is slow, and LLM extraction returns plausible but wrong total
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-invoice-extractor
+pip install "git+https://github.com/Trysac/u100-invoice-extractor"
 # or
-uv add trysac-invoice-extractor
+uv add "git+https://github.com/Trysac/u100-invoice-extractor"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
