@@ -5,6 +5,8 @@
 
 Extract invoices and receipts from text into validated JSON with Decimal arithmetic checks per ISO 4217 minor units and a bounded LLM repair loop.
 
+No model client is included: pass your own `LLMPort`; `FakeLLM` and `RecordedLLM` are for tests.
+
 ## Problem
 
 Invoice data entry is slow, and LLM extraction returns plausible but wrong totals, floats that lose cents and amounts in mixed number formats. Cloud document APIs are vendor-locked and template tools need rules per vendor. This library parses amounts strictly, validates arithmetic with Decimal to the currency's minor unit, and asks the model to repair specific errors, so callers receive structured data with explicit issues.
